@@ -17,3 +17,7 @@ libs/
 # 编辑器/系统
 .DS_Store
 *.swp
+
+# 敏感文件（含真实密钥/证书，不入库）
+config.json
+upstream.pem
