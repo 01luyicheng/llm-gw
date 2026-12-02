@@ -1,0 +1,19 @@
+# 备份文件
+*.bak
+*.bak.*
+*.bak-*
+
+# 日志
+logs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 依赖目录（运行时可用的 PYTHONPATH）
+libs/
+
+# 编辑器/系统
+.DS_Store
+*.swp
